@@ -1,0 +1,13 @@
+geno1:           /Users/ell_thales/qpadm_project2/merged_decomp2.geno
+snp1:            /Users/ell_thales/qpadm_project2/merged_decomp2.snp
+ind1:            /Users/ell_thales/qpadm_project2/merged_decomp2.ind
+geno2:           /Users/ell_thales/qpadm_project2/cand_extract.geno
+snp2:            /Users/ell_thales/qpadm_project2/cand_extract.snp
+ind2:            /Users/ell_thales/qpadm_project2/cand_extract.ind
+genooutfilename: /Users/ell_thales/qpadm_project2/merged_postBA.geno
+snpoutfilename:  /Users/ell_thales/qpadm_project2/merged_postBA.snp
+indoutfilename:  /Users/ell_thales/qpadm_project2/merged_postBA.ind
+outputformat:    EIGENSTRAT
+docheck:         YES
+hashcheck:       NO
+strandcheck:     YES
